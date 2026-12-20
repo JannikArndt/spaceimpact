@@ -7,7 +7,7 @@
 # new digests weekly and dependabot-merge.yml merges and deploys them once
 # the checks pass. Resolve by hand with
 #   docker buildx imagetools inspect node:24-alpine
-FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
 WORKDIR /app
 ENV NODE_ENV=production PORT=80
 # Exactly INPUTS in server/buildid.mjs (test/deploy-contract.test.mjs checks).
